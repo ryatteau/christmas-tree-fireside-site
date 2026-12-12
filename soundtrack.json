@@ -140,9 +140,9 @@
     "title": "Deck the Halls",
     "artist": "Mannheim Steamroller",
     "reference": "https://www.youtube.com/watch?v=QjsjIXCrwgA",
-    "file": "/assets/recordings/deck-the-halls-festive.mp3",
-    "start": 36.364,
-    "end": 65.455,
+    "file": "/assets/recordings/excerpts/deck-the-halls-festive.mp3",
+    "start": 0,
+    "end": 29.091,
     "beats": [
       0.0,
       0.455,
@@ -232,6 +232,11 @@
       "source": "https://sheetsound.com/music/deck-the-halls-festive",
       "license": "SheetSound licence",
       "licenseUrl": "https://sheetsound.com/licence"
+    },
+    "sourceExcerpt": {
+      "file": "/assets/recordings/deck-the-halls-festive.mp3",
+      "start": 36.364,
+      "end": 65.455
     }
   },
   {
@@ -240,127 +245,120 @@
     "title": "Little Drummer Boy (Remastered 2011)",
     "artist": "Bob Seger & The Silver Bullet Band",
     "reference": "https://www.youtube.com/watch?v=41cvukwmqhk",
-    "file": "/assets/recordings/militaire-electronic.mp3",
-    "start": 9.315,
-    "end": 32.933,
+    "file": "/assets/recordings/excerpts/little-drummer-boy.mp3",
+    "start": 0,
+    "end": 24.8,
     "beats": [
-      0.037,
-      0.277,
-      0.527,
-      0.767,
-      1.017,
-      1.257,
-      1.507,
-      1.757,
-      1.997,
-      2.247,
-      2.497,
-      2.737,
-      2.987,
-      3.227,
-      3.487,
-      3.717,
-      3.967,
-      4.207,
-      4.457,
-      4.707,
-      4.947,
-      5.197,
-      5.447,
-      5.687,
-      5.937,
-      6.177,
-      6.427,
-      6.667,
-      6.917,
-      7.167,
-      7.407,
-      7.657,
-      7.897,
-      8.147,
-      8.377,
-      8.637,
-      8.887,
-      9.127,
-      9.377,
-      9.617,
-      9.867,
-      10.107,
-      10.357,
-      10.607,
-      10.847,
-      11.097,
-      11.347,
-      11.587,
-      11.837,
-      12.077,
-      12.327,
-      12.577,
-      12.817,
-      13.067,
-      13.317,
-      13.557,
-      13.797,
-      14.047,
-      14.297,
-      14.537,
-      14.787,
-      15.027,
-      15.277,
-      15.527,
-      15.767,
-      16.017,
-      16.267,
-      16.507,
-      16.757,
-      16.997,
-      17.247,
-      17.487,
-      17.737,
-      17.977,
-      18.227,
-      18.477,
-      18.717,
-      18.967,
-      19.217,
-      19.457,
-      19.707,
-      19.947,
-      20.197,
-      20.447,
-      20.687,
-      20.927,
-      21.187,
-      21.427,
-      21.667,
-      21.917,
-      22.157,
-      22.407,
-      22.657,
-      22.897,
-      23.147,
-      23.387
+      0.0,
+      0.31,
+      0.62,
+      0.93,
+      1.24,
+      1.55,
+      1.86,
+      2.17,
+      2.48,
+      2.79,
+      3.1,
+      3.41,
+      3.72,
+      4.03,
+      4.34,
+      4.65,
+      4.96,
+      5.27,
+      5.58,
+      5.89,
+      6.2,
+      6.51,
+      6.82,
+      7.13,
+      7.44,
+      7.75,
+      8.06,
+      8.37,
+      8.68,
+      8.99,
+      9.3,
+      9.61,
+      9.92,
+      10.23,
+      10.54,
+      10.85,
+      11.16,
+      11.47,
+      11.78,
+      12.09,
+      12.4,
+      12.71,
+      13.02,
+      13.33,
+      13.64,
+      13.95,
+      14.26,
+      14.57,
+      14.88,
+      15.19,
+      15.5,
+      15.81,
+      16.12,
+      16.43,
+      16.74,
+      17.05,
+      17.36,
+      17.67,
+      17.98,
+      18.29,
+      18.6,
+      18.91,
+      19.22,
+      19.53,
+      19.84,
+      20.15,
+      20.46,
+      20.77,
+      21.08,
+      21.39,
+      21.7,
+      22.01,
+      22.32,
+      22.63,
+      22.94,
+      23.25,
+      23.56,
+      23.87,
+      24.18,
+      24.49,
+      24.8
     ],
     "accents": [
-      0.037,
-      1.997,
-      3.967,
-      5.937,
-      7.897,
-      9.867,
-      11.837,
-      13.797,
-      15.767,
-      17.737,
-      19.707,
-      21.667
+      0.0,
+      1.24,
+      2.48,
+      3.72,
+      4.96,
+      6.2,
+      7.44,
+      8.68,
+      9.92,
+      11.16,
+      12.4,
+      13.64,
+      14.88,
+      16.12,
+      17.36,
+      18.6,
+      19.84,
+      21.08,
+      22.32
     ],
     "recording": {
-      "title": "Militaire Electronic",
-      "artist": "Kevin MacLeod",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100442",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      "title": "The Little Drummer Boy",
+      "artist": "Fireside Collection instrumental",
+      "source": "https://www.halleonard.com/product/35013045/the-little-drummer-boy",
+      "license": "Instrumental arrangement for this collection",
+      "licenseUrl": "https://www.halleonard.com/product/35013045/the-little-drummer-boy",
+      "localArrangement": true
     }
   },
   {
@@ -369,9 +367,9 @@
     "title": "Skating",
     "artist": "Vince Guaraldi Trio",
     "reference": "https://www.youtube.com/watch?v=0G9dGKpdh38",
-    "file": "/assets/recordings/winter-air-force-strings.mp3",
-    "start": 62.345,
-    "end": 82.255,
+    "file": "/assets/recordings/excerpts/winter-air-force-strings.mp3",
+    "start": 0,
+    "end": 19.91,
     "beats": [
       0.047,
       0.397,
@@ -450,6 +448,11 @@
       "source": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_4_Winter_Air_Force_Strings_-_United_States_Air_Force_Band.mp3",
       "license": "Public domain in the United States",
       "licenseUrl": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_4_Winter_Air_Force_Strings_-_United_States_Air_Force_Band.mp3#Licensing"
+    },
+    "sourceExcerpt": {
+      "file": "/assets/recordings/winter-air-force-strings.mp3",
+      "start": 62.345,
+      "end": 82.255
     }
   },
   {
@@ -458,9 +461,9 @@
     "title": "Sleigh Ride",
     "artist": "The Brian Setzer Orchestra",
     "reference": "https://www.youtube.com/watch?v=NGVtpi4qhZs",
-    "file": "/assets/recordings/up-on-a-housetop.mp3",
-    "start": 1.39,
-    "end": 22.722,
+    "file": "/assets/recordings/excerpts/up-on-a-housetop.mp3",
+    "start": 0,
+    "end": 21.332,
     "beats": [
       0.032,
       0.362,
@@ -552,6 +555,11 @@
       "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100365",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "sourceExcerpt": {
+      "file": "/assets/recordings/up-on-a-housetop.mp3",
+      "start": 1.39,
+      "end": 22.722
     }
   },
   {
@@ -560,9 +568,9 @@
     "title": "The Muffin Man",
     "artist": "HushSounds",
     "reference": "https://audiojungle.net/item/the-muffin-man/33508552",
-    "file": "/assets/recordings/five-card-shuffle.mp3",
-    "start": 5.815,
-    "end": 28.158,
+    "file": "/assets/recordings/excerpts/five-card-shuffle.mp3",
+    "start": 0,
+    "end": 22.343,
     "beats": [
       0.027,
       0.507,
@@ -634,6 +642,11 @@
       "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100227",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "sourceExcerpt": {
+      "file": "/assets/recordings/five-card-shuffle.mp3",
+      "start": 5.815,
+      "end": 28.158
     }
   },
   {
@@ -642,9 +655,9 @@
     "title": "Jingle Bells",
     "artist": "Larry Sue · handbells and piano",
     "reference": "https://vimeo.com/658239591",
-    "file": "/assets/recordings/jingle-bells-festive.mp3",
-    "start": 83.2,
-    "end": 108.8,
+    "file": "/assets/recordings/excerpts/jingle-bells-festive.mp3",
+    "start": 0,
+    "end": 25.6,
     "beats": [
       0.0,
       0.4,
@@ -736,6 +749,11 @@
       "source": "https://sheetsound.com/music/jingle-bells-festive",
       "license": "SheetSound licence",
       "licenseUrl": "https://sheetsound.com/licence"
+    },
+    "sourceExcerpt": {
+      "file": "/assets/recordings/jingle-bells-festive.mp3",
+      "start": 83.2,
+      "end": 108.8
     }
   },
   {
@@ -744,9 +762,9 @@
     "title": "The Skaters’ Waltz",
     "artist": "Royal Philharmonic Orchestra · Anthony Inglis",
     "reference": "https://www.youtube.com/watch?v=J3e4gNhs3ms",
-    "file": "/assets/recordings/skaters.mp3",
-    "start": 35.82,
-    "end": 51.86,
+    "file": "/assets/recordings/excerpts/skaters.mp3",
+    "start": 0,
+    "end": 16.04,
     "beats": [
       0.0,
       0.389,
@@ -823,6 +841,11 @@
       "source": "https://www.fiftysounds.com/royalty-free-music/the-skaters-waltz.html",
       "license": "FiftySounds licence",
       "licenseUrl": "https://www.fiftysounds.com/music-license.html"
+    },
+    "sourceExcerpt": {
+      "file": "/assets/recordings/skaters.mp3",
+      "start": 35.82,
+      "end": 51.86
     }
   },
   {
@@ -831,9 +854,9 @@
     "title": "Waltz of the Flowers",
     "artist": "Simon Rattle and the London Symphony Orchestra",
     "reference": "https://www.youtube.com/watch?v=jsr6ayYJWlw",
-    "file": "/assets/recordings/flowers.mp3",
-    "start": 32.37,
-    "end": 49.91,
+    "file": "/assets/recordings/excerpts/flowers.mp3",
+    "start": 0,
+    "end": 17.54,
     "beats": [
       0.0,
       0.309,
@@ -909,6 +932,11 @@
       "source": "https://www.loc.gov/item/jukebox-59860/",
       "license": "U.S. public domain",
       "licenseUrl": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/"
+    },
+    "sourceExcerpt": {
+      "file": "/assets/recordings/flowers.mp3",
+      "start": 32.37,
+      "end": 49.91
     }
   },
   {
@@ -917,9 +945,9 @@
     "title": "Over the Waves",
     "artist": "WurliTzer 153 band organ · SteamCrane",
     "reference": "https://www.youtube.com/watch?v=BVJB_Yo2s1w",
-    "file": "/assets/recordings/over-the-waves.mp3",
-    "start": 9.55,
-    "end": 35.18,
+    "file": "/assets/recordings/excerpts/over-the-waves.mp3",
+    "start": 0,
+    "end": 25.63,
     "beats": [
       0.0,
       0.419,
@@ -1027,6 +1055,11 @@
       "source": "https://www.loc.gov/item/jukebox-118300/",
       "license": "U.S. public domain",
       "licenseUrl": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/"
+    },
+    "sourceExcerpt": {
+      "file": "/assets/recordings/over-the-waves.mp3",
+      "start": 9.55,
+      "end": 35.18
     }
   },
   {
@@ -1035,9 +1068,9 @@
     "title": "The Syncopated Clock",
     "artist": "Arthur Fiedler & the Boston Pops",
     "reference": "https://www.youtube.com/watch?v=-3QA16Te44M",
-    "file": "/assets/recordings/professor-and-the-plant.mp3",
-    "start": 7.895,
-    "end": 29.385,
+    "file": "/assets/recordings/excerpts/professor-and-the-plant.mp3",
+    "start": 0,
+    "end": 21.49,
     "beats": [
       0.027,
       0.507,
@@ -1089,8 +1122,8 @@
       21.067
     ],
     "accents": [
-      1.877,
-      9.157,
+      10.927,
+      13.587,
       16.257
     ],
     "recording": {
@@ -1099,6 +1132,11 @@
       "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100105",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "sourceExcerpt": {
+      "file": "/assets/recordings/professor-and-the-plant.mp3",
+      "start": 7.895,
+      "end": 29.385
     }
   },
   {
@@ -1107,9 +1145,9 @@
     "title": "Pop Goes the Weasel",
     "artist": "1971 Mattel toy · Lucky Penny Shop",
     "reference": "https://www.youtube.com/watch?v=zNoh2R-wQRk",
-    "file": "/assets/recordings/pop-weasel.mp3",
-    "start": 56.69,
-    "end": 67.65,
+    "file": "/assets/recordings/excerpts/pop-weasel.mp3",
+    "start": 0,
+    "end": 10.96,
     "beats": [
       0.0,
       0.379,
@@ -1154,6 +1192,11 @@
       "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100724",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "sourceExcerpt": {
+      "file": "/assets/recordings/pop-weasel.mp3",
+      "start": 56.69,
+      "end": 67.65
     }
   },
   {
@@ -1162,9 +1205,9 @@
     "title": "Dance of the Sugar Plum Fairy",
     "artist": "The Royal Ballet",
     "reference": "https://www.youtube.com/watch?v=zV1qLYukTH8",
-    "file": "/assets/recordings/sugar-plum.mp3",
-    "start": 5.56,
-    "end": 27.2,
+    "file": "/assets/recordings/excerpts/sugar-plum.mp3",
+    "start": 0,
+    "end": 21.64,
     "beats": [
       0.0,
       0.479,
@@ -1236,6 +1279,11 @@
       "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100625",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "sourceExcerpt": {
+      "file": "/assets/recordings/sugar-plum.mp3",
+      "start": 5.56,
+      "end": 27.2
     }
   }
 ]
